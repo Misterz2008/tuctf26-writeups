@@ -46,11 +46,10 @@ All four were **medium, 50 points**.
 │   ├── 03-supersync.md
 │   └── 04-medgraph-reloaded.md
 ├── assets/
-│   └── certificate.pdf
-├── post_A.txt
-└── post_B.txt
+    └── certificate.pdf
+
 ```
 
 ## Post
 
-LinkedIn post: https://www.linkedin.com/feed/update/urn:li:share:7535452822608367616/
+LinkedIn post: [https://www.linkedin.com/feed/update/urn:li:share:7535452822608367616/](https://lnkd.in/p/dhErTdTu)
