@@ -53,4 +53,4 @@ All four were **medium, 50 points**.
 
 ## Post
 
-LinkedIn post: link to be added here after publishing.
+LinkedIn post: https://www.linkedin.com/feed/update/urn:li:share:7535452822608367616/
