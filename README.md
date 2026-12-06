@@ -51,5 +51,4 @@ All four were **medium, 50 points**.
 ```
 
 ## Post
-
-LinkedIn post: [https://www.linkedin.com/feed/update/urn:li:share:7535452822608367616/](https://lnkd.in/p/dhErTdTu)
+LinkedIn post: [Read the post on LinkedIn](https://www.linkedin.com/feed/update/urn:li:share:7535452822608367616/)
